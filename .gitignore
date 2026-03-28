@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Build output
+dist/
+build/
+*.o
+*.app
+.build/
+
+# IDE
+.vscode/
+.idea/
+*.xcworkspace/
+*.xcuserdata/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# SuperClaude (auto-generated)
+.superclaude/
+
+# Logs
+*.log
+npm-debug.log*
