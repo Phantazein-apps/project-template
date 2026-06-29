@@ -1,3 +1,23 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="project-template — the Phantazein development framework" width="100%">
+
+<p>
+  <img src="https://img.shields.io/badge/template-use%20this%20repo-ff0018?style=flat-square&labelColor=000000" alt="Use this template">
+  <img src="https://img.shields.io/badge/framework-VECTOR%20·%20CLAUDE%20·%20ARCHITECTURE-ff0018?style=flat-square&labelColor=000000" alt="Framework">
+  <img src="https://img.shields.io/badge/runtime-Claude%20Code-f4f2ee?style=flat-square&labelColor=000000" alt="Claude Code">
+</p>
+
+**The Phantazein development framework — a doctrine-first scaffold for AI-assisted projects.**
+
+<sub>Part of the <a href="https://phantazein.com">Phantazein</a> toolkit · click **Use this template** to start a new project</sub>
+
+</div>
+
+---
+
+> **Note for new projects:** the hero above is the template's own banner. After cloning, replace `assets/banner.svg` with your project's banner (or remove it).
+
 # [PROJECT_NAME]
 
 > [One-line description]
@@ -42,8 +62,9 @@ This project follows the [Phantazein Development Framework](https://github.com/P
 
 1. Click **Use this template** on GitHub (or clone and re-init)
 2. Replace all `[PLACEHOLDER]` values in VECTOR.md, CLAUDE.md, ARCHITECTURE.md
-3. Delete this "Using This Template" section from README
-4. Start building
+3. Replace `assets/banner.svg` with your project's banner (or remove the hero block)
+4. Delete this "Using This Template" section and the "Note for new projects" line from README
+5. Start building
 
 ## Framework Components
 
